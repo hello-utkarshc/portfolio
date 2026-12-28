@@ -167,7 +167,7 @@ function App() {
         </motion.div>
 
         <div className="hero-meta">
-          <span>PORTFOLIO / 2026</span>
+          <span>PORTFOLIO</span>
           <span>BASED IN INDIA</span>
           <a href="#about">
             SCROLL TO EXPLORE <ArrowDown size={13} />
@@ -527,7 +527,7 @@ function App() {
             UTKARSH<span>.</span>
           </a>
           
-          <span>© 2026</span>
+          <span>© 2027</span>
         </div>
       </footer>
     </main>
