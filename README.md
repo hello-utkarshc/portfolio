@@ -1,16 +1,96 @@
-# React + Vite
+# Utkarsh Chaubey — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal developer portfolio built to showcase my technical skills, projects, certifications, and background as an aspiring software developer.
 
-Currently, two official plugins are available:
+**Live Website:** [utkarshchaubey.vercel.app](https://utkarshchaubey.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About
 
-## React Compiler
+I'm Utkarsh Chaubey, a B.Tech engineering student interested in software development, backend engineering, and problem-solving.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This portfolio highlights my development journey, technical interests, and projects.
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **Frontend:** React.js, JavaScript, HTML5, CSS3
+- **Build Tool:** Vite
+- **Animations:** Motion
+- **Icons:** Lucide React
+- **Deployment:** Vercel
+- **Version Control:** Git & GitHub
+
+## Features
+
+- Responsive dark-themed interface
+- Animated hero section and interactive elements
+- Technical skills organized by category
+- Featured project showcase
+- Certification and credential links
+- Downloadable resume
+- Contact links for email, LinkedIn, and GitHub
+
+## Featured Projects
+
+### 1. BlackCoffee
+
+A real-time messaging application supporting private conversations and group messaging.
+
+**Technologies:** React, Node.js, Express.js, MongoDB, Socket.IO
+
+- [Live Demo](https://blackcoffee-w47a.onrender.com)
+- [Source Code](https://github.com/hello-utkarshc/BlackCoffee)
+
+### 2. VINGO
+
+A multi-role food delivery management platform developed as a team project using the MERN stack.
+
+**Technologies:** MongoDB, Express.js, React, Node.js, JavaScript
+
+## Run Locally
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+git clone https://github.com/hello-utkarshc/portfolio.git
+
+cd portfolio
+
+npm install
+```
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+### Production Build
+
+```bash
+npm run build
+```
+
+The production-ready files are generated in the `dist` directory.
+
+## Deployment
+
+The portfolio is deployed using Vercel.
+
+Updates pushed to the GitHub `main` branch trigger automatic deployments.
+
+## Contact
+
+- **Email:** hello.utkarshc@gmail.com
+- **GitHub:** [hello-utkarshc](https://github.com/hello-utkarshc)
+- **LinkedIn:** [Utkarsh Chaubey](https://www.linkedin.com/in/utkarshchaubey/)
+
+---
+
+© 2026 Utkarsh Chaubey. All rights reserved.
