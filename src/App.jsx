@@ -46,7 +46,7 @@ const certifications = [
     date: 'October 12, 2025',
     description:
       'Course covering Java programming fundamentals, object-oriented programming, and core concepts of Java development.',
-    icon: Terminal,
+    icon: Code2,
     credential: 'UC-1410cecd-9923-4994-82a5-3a046066150b',
     link: 'https://www.udemy.com/certificate/UC-1410cecd-9923-4994-82a5-3a046066150b/',
     linkText: 'Verify certificate',
