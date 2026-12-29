@@ -490,12 +490,7 @@ function App() {
             </div>
 
             <div className="contact-links">
-              <a href="mailto:hello.utkarshc@gmail.com">
-                <span>EMAIL</span>
-                <strong>hello.utkarshc@gmail.com</strong>
-                <ArrowUpRight size={17} />
-              </a>
-
+              
               <a
                 href="https://www.linkedin.com/in/utkarshchaubey/"
                 target="_blank"
@@ -524,7 +519,7 @@ function App() {
       <footer className="footer">
         <div className="container footer-content">
           <a href="#home" className="footer-brand">
-            UTKARSH<span>.</span>
+            UTKARSH CHAUBEY<span>.</span>
           </a>
           
           <span>© 2027</span>
